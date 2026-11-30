@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNjdWdGhzUlVwbjVzTWNMZmhUaGM0YnVORUY2UTV0Y1NPOXlERXVJdUMzT0p5TzhEWFljVmZlMVIwREtueXdXTjQ0V1N6bDQ5dlJ3MGFzVjlfcVBPLVE2WFBTUlVyakpFVXM4dmNLOWhuYms?oc=5",
+    "title": "חזרה למלון עם בעלה – ונהרגה מתקיפת היפופוטם",
+    "description": "חזרה למלון עם בעלה – ונהרגה מתקיפת היפופוטם  mako",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNjdWdGhzUlVwbjVzTWNMZmhUaGM0YnVORUY2UTV0Y1NPOXlERXVJdUMzT0p5TzhEWFljVmZlMVIwREtueXdXTjQ0V1N6bDQ5dlJ3MGFzVjlfcVBPLVE2WFBTUlVyakpFVXM4dmNLOWhuYms?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "timestamp": 1796044980000,
+    "source": "mako",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNjdWdGhzUlVwbjVzTWNMZmhUaGM0YnVORUY2UTV0Y1NPOXlERXVJdUMzT0p5TzhEWFljVmZlMVIwREtueXdXTjQ0V1N6bDQ5dlJ3MGFzVjlfcVBPLVE2WFBTUlVyakpFVXM4dmNLOWhuYms?oc=5",
+    "rssid": "laN352",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "South Africa",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNWZlaWNteG1iX3poVjU3S3BBRmo1emNYMU1KdDMySXpOZ2dPMWdPczV5LXZOMnA3djJMTXp6RERqTTVzclQ4Z1dWWDFHZm1Nd0I5VDZoNjFXQklGZ1ZBWUtUWUxOMUR2Y09leERmZUxxODVPWmpV?oc=5",
+    "title": "ארסלור מיטל מוכרת את רוב אחזקותיה בדרום אפריקה ל-IDC מאת Investing.com",
+    "description": "ארסלור מיטל מוכרת את רוב אחזקותיה בדרום אפריקה ל-IDC מאת Investing.com  Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNWZlaWNteG1iX3poVjU3S3BBRmo1emNYMU1KdDMySXpOZ2dPMWdPczV5LXZOMnA3djJMTXp6RERqTTVzclQ4Z1dWWDFHZm1Nd0I5VDZoNjFXQklGZ1ZBWUtUWUxOMUR2Y09leERmZUxxODVPWmpV?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "timestamp": 1796028536000,
+    "source": "Investing.com",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNWZlaWNteG1iX3poVjU3S3BBRmo1emNYMU1KdDMySXpOZ2dPMWdPczV5LXZOMnA3djJMTXp6RERqTTVzclQ4Z1dWWDFHZm1Nd0I5VDZoNjFXQklGZ1ZBWUtUWUxOMUR2Y09leERmZUxxODVPWmpV?oc=5",
+    "rssid": "laN352",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "South Africa",
+    "likes": 0,
+    "comments": 0
+  }
+]
