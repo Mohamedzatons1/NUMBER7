@@ -606,43 +606,5 @@
     "extra": "France",
     "likes": 0,
     "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDRmVKX2Y1Ml9qQUd0LWt1OWZTQmZLWU5fb1J1RmFJWlVxdVhkTk9tbEIzZVVNWTlsSFdoU0UycFNaMDNvU2VCUlJGQ0FrNkdUUDRsRFhwTQ?oc=5",
-    "title": "מורידים מזוזות, מסתירים יהדות ושוקלים לעזוב: הסקר שמטלטל את צרפת",
-    "description": "מורידים מזוזות, מסתירים יהדות ושוקלים לעזוב: הסקר שמטלטל את צרפת  וואלה",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDRmVKX2Y1Ml9qQUd0LWt1OWZTQmZLWU5fb1J1RmFJWlVxdVhkTk9tbEIzZVVNWTlsSFdoU0UycFNaMDNvU2VCUlJGQ0FrNkdUUDRsRFhwTQ?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-    "timestamp": 1795870516000,
-    "source": "וואלה",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDRmVKX2Y1Ml9qQUd0LWt1OWZTQmZLWU5fb1J1RmFJWlVxdVhkTk9tbEIzZVVNWTlsSFdoU0UycFNaMDNvU2VCUlJGQ0FrNkdUUDRsRFhwTQ?oc=5",
-    "rssid": "laN254",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "France",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ3FMUFdOR3lhbk1hX0hPQ0NCRklFMU5IbE01V2lNTHFZOTQ2dkVtZVRzRWhYXzZTa0dqZXZTNThJQ0NPNlRxN2N3VERFbkEyZlZMODRZUmNESWw1S3pGb2ZWTzcwdFlP?oc=5",
-    "title": "אזהרה לצרפת: S&P מורידה את אופק הדירוג ל\"שלילי\"",
-    "description": "אזהרה לצרפת: S&P מורידה את אופק הדירוג ל\"שלילי\"  כלכליסט",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ3FMUFdOR3lhbk1hX0hPQ0NCRklFMU5IbE01V2lNTHFZOTQ2dkVtZVRzRWhYXzZTa0dqZXZTNThJQ0NPNlRxN2N3VERFbkEyZlZMODRZUmNESWw1S3pGb2ZWTzcwdFlP?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1795854660000,
-    "source": "כלכליסט",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ3FMUFdOR3lhbk1hX0hPQ0NCRklFMU5IbE01V2lNTHFZOTQ2dkVtZVRzRWhYXzZTa0dqZXZTNThJQ0NPNlRxN2N3VERFbkEyZlZMODRZUmNESWw1S3pGb2ZWTzcwdFlP?oc=5",
-    "rssid": "laN254",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "France",
-    "likes": 0,
-    "comments": 0
   }
 ]
