@@ -245,43 +245,5 @@
     "extra": "Italy",
     "likes": 0,
     "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CbkpscjkyZE1fX0tWRlZwWnQxVUZfQnBWbEVtQVVmbG1PS3FoSUVKQ0NvVHBVdDBOV3kxekJUb084YnRNaTlqUHpPcUxoYW12aEpJ?oc=5",
-    "title": "היום: שביתה כללית ברחבי איטליה, שיבושים בתחבורה הציבורית, ברכבות ובתעופה",
-    "description": "היום: שביתה כללית ברחבי איטליה, שיבושים בתחבורה הציבורית, ברכבות ובתעופה  PassportNews",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CbkpscjkyZE1fX0tWRlZwWnQxVUZfQnBWbEVtQVVmbG1PS3FoSUVKQ0NvVHBVdDBOV3kxekJUb084YnRNaTlqUHpPcUxoYW12aEpJ?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1796381760000,
-    "source": "PassportNews",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CbkpscjkyZE1fX0tWRlZwWnQxVUZfQnBWbEVtQVVmbG1PS3FoSUVKQ0NvVHBVdDBOV3kxekJUb084YnRNaTlqUHpPcUxoYW12aEpJ?oc=5",
-    "rssid": "laN275",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "Italy",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56enlId0h2ZjNSX1R5bnFNeW0wR3JabllKNXk1SzhCZ3A5MUNGYk0yNGVhenlnb1NrRXRqSEZYeW12RVBHUnZ6SDVoNElMdUhaX0xQZF9RWGhVcW9PMTdzNENFUWFuNE5hNE9XbQ?oc=5",
-    "title": "מס של 1% בלבד: הפתרון המפתיע של איטליה למשבר הדיור",
-    "description": "מס של 1% בלבד: הפתרון המפתיע של איטליה למשבר הדיור  מקור ראשון",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56enlId0h2ZjNSX1R5bnFNeW0wR3JabllKNXk1SzhCZ3A5MUNGYk0yNGVhenlnb1NrRXRqSEZYeW12RVBHUnZ6SDVoNElMdUhaX0xQZF9RWGhVcW9PMTdzNENFUWFuNE5hNE9XbQ?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1796371200000,
-    "source": "מקור ראשון",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56enlId0h2ZjNSX1R5bnFNeW0wR3JabllKNXk1SzhCZ3A5MUNGYk0yNGVhenlnb1NrRXRqSEZYeW12RVBHUnZ6SDVoNElMdUhaX0xQZF9RWGhVcW9PMTdzNENFUWFuNE5hNE9XbQ?oc=5",
-    "rssid": "laN275",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "Italy",
-    "likes": 0,
-    "comments": 0
   }
 ]
