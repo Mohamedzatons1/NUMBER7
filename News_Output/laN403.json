@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UXpXM0Q5bHgtcmR0OXR0YmpQLVZabmFzdVZGV1pQZHFUdWEtdUo3ZWN0SEtvdUNOOEtrbkkzY04wNkk5bW9ZMGJnMjMtN3BVd0I1NTdxY0hDMUREWDE0eGlVNjEtX1lwQ0JCcQ?oc=5",
+    "title": "Belgijos rinktinė foto",
+    "description": "Belgijos rinktinė foto  BasketNews.lt",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UXpXM0Q5bHgtcmR0OXR0YmpQLVZabmFzdVZGV1pQZHFUdWEtdUo3ZWN0SEtvdUNOOEtrbkkzY04wNkk5bW9ZMGJnMjMtN3BVd0I1NTdxY0hDMUREWDE0eGlVNjEtX1lwQ0JCcQ?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "timestamp": 1797121593000,
+    "source": "BasketNews.lt",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UXpXM0Q5bHgtcmR0OXR0YmpQLVZabmFzdVZGV1pQZHFUdWEtdUo3ZWN0SEtvdUNOOEtrbkkzY04wNkk5bW9ZMGJnMjMtN3BVd0I1NTdxY0hDMUREWDE0eGlVNjEtX1lwQ0JCcQ?oc=5",
+    "rssid": "laN403",
+    "topic": "news",
+    "lang": "general",
+    "category": "الليتوانية",
+    "extra": "Belgium",
+    "likes": 0,
+    "comments": 0
+  }
+]
