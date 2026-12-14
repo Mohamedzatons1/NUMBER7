@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd01BTnNpM2pCX0diOTkzYklNZV9WR3RQdUU2VW9uaXZTaGVERXVLMjd5NFNNWDJCREFEVjFJNTJ3d3BzcmhJTVF2NEJGOFU5dlliLXp4bElkOGZYSFI5UW9JOTBvcGNQbDJoUlN4T3BHOWtoMUUtOU55RnR5elVUOFB4dw?oc=5",
+    "title": "מבצע מעצר בביירות: מבוקש בינלאומי נתפס לפני טיסה",
+    "description": "מבצע מעצר בביירות: מבוקש בינלאומי נתפס לפני טיסה  כיכר השבת",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd01BTnNpM2pCX0diOTkzYklNZV9WR3RQdUU2VW9uaXZTaGVERXVLMjd5NFNNWDJCREFEVjFJNTJ3d3BzcmhJTVF2NEJGOFU5dlliLXp4bElkOGZYSFI5UW9JOTBvcGNQbDJoUlN4T3BHOWtoMUUtOU55RnR5elVUOFB4dw?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "timestamp": 1797152484000,
+    "source": "כיכר השבת",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd01BTnNpM2pCX0diOTkzYklNZV9WR3RQdUU2VW9uaXZTaGVERXVLMjd5NFNNWDJCREFEVjFJNTJ3d3BzcmhJTVF2NEJGOFU5dlliLXp4bElkOGZYSFI5UW9JOTBvcGNQbDJoUlN4T3BHOWtoMUUtOU55RnR5elVUOFB4dw?oc=5",
+    "rssid": "laN206",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "Bahrain",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0Jfdnk1UG9CckUwZi1XdVlBdjJ3MjEyOGdRWVREamd5cFdGYXN1S3dPZW1JdE4wOElOMWk1Q3NFVlYxYWhfQnotZ09HNlFUczlKbFlqRHdhWUpYVWpUTF82U3VweFZ5ZDNuV2pmQkotcFBKVlY2bHZCbFZkbW5tcWxfN2wzcUdUNU8xaGVUOWlKbmhsU1VHcFFhNHVnaXh4LW9r?oc=5",
+    "title": "Umm Al Hassam 1 - 3 Bahrain SC (02.11) - (גביע המלך)",
+    "description": "Umm Al Hassam 1 - 3 Bahrain SC (02.11) - (גביע המלך)  365Scores",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0Jfdnk1UG9CckUwZi1XdVlBdjJ3MjEyOGdRWVREamd5cFdGYXN1S3dPZW1JdE4wOElOMWk1Q3NFVlYxYWhfQnotZ09HNlFUczlKbFlqRHdhWUpYVWpUTF82U3VweFZ5ZDNuV2pmQkotcFBKVlY2bHZCbFZkbW5tcWxfN2wzcUdUNU8xaGVUOWlKbmhsU1VHcFFhNHVnaXh4LW9r?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "timestamp": 1797019927000,
+    "source": "365Scores",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0Jfdnk1UG9CckUwZi1XdVlBdjJ3MjEyOGdRWVREamd5cFdGYXN1S3dPZW1JdE4wOElOMWk1Q3NFVlYxYWhfQnotZ09HNlFUczlKbFlqRHdhWUpYVWpUTF82U3VweFZ5ZDNuV2pmQkotcFBKVlY2bHZCbFZkbW5tcWxfN2wzcUdUNU8xaGVUOWlKbmhsU1VHcFFhNHVnaXh4LW9r?oc=5",
+    "rssid": "laN206",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "Bahrain",
+    "likes": 0,
+    "comments": 0
+  }
+]
