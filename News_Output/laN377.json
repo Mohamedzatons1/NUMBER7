@@ -36,5 +36,43 @@
     "extra": "United States",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2amk3ZXRibXdPamF5QTBJTlIxZTMxTjNzdVE4WWlzeENySkZRQ0xmRDJkRV9jd2dxRmZaZDFzS3J1em8tWTl0RXpRYjhzMW5PeHhncGNBOE5Jb1lNNjFYWGJn?oc=5",
+    "title": "טראמפ לזלנסקי: אתה מאבד את המדינה שלך - חייב לעשות עסקה",
+    "description": "טראמפ לזלנסקי: אתה מאבד את המדינה שלך - חייב לעשות עסקה  News1",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2amk3ZXRibXdPamF5QTBJTlIxZTMxTjNzdVE4WWlzeENySkZRQ0xmRDJkRV9jd2dxRmZaZDFzS3J1em8tWTl0RXpRYjhzMW5PeHhncGNBOE5Jb1lNNjFYWGJn?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "timestamp": 1797148800000,
+    "source": "News1",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2amk3ZXRibXdPamF5QTBJTlIxZTMxTjNzdVE4WWlzeENySkZRQ0xmRDJkRV9jd2dxRmZaZDFzS3J1em8tWTl0RXpRYjhzMW5PeHhncGNBOE5Jb1lNNjFYWGJn?oc=5",
+    "rssid": "laN377",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "United States",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IZllnNzRDZmhTUHlUTHAzOURxNk9rSFM4a2k4VFpIRV9OeVBnbHpHRGdpTjF1OWVQZVVXM05UWk9RS2haQ19YNjRoUVh3SUFNTzBSelBPT0t3NlJnLV9fX0F3?oc=5",
+    "title": "זלנסקי משיב לרוביו: \"משפחות שכולות אינן חייבות לומר תודה - עדיף לשתוק\"",
+    "description": "זלנסקי משיב לרוביו: \"משפחות שכולות אינן חייבות לומר תודה - עדיף לשתוק\"  News1",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IZllnNzRDZmhTUHlUTHAzOURxNk9rSFM4a2k4VFpIRV9OeVBnbHpHRGdpTjF1OWVQZVVXM05UWk9RS2haQ19YNjRoUVh3SUFNTzBSelBPT0t3NlJnLV9fX0F3?oc=5",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "timestamp": 1797148800000,
+    "source": "News1",
+    "publisher_id": "news.google.com",
+    "type": "article",
+    "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IZllnNzRDZmhTUHlUTHAzOURxNk9rSFM4a2k4VFpIRV9OeVBnbHpHRGdpTjF1OWVQZVVXM05UWk9RS2haQ19YNjRoUVh3SUFNTzBSelBPT0t3NlJnLV9fX0F3?oc=5",
+    "rssid": "laN377",
+    "topic": "news",
+    "lang": "general",
+    "category": "العبرية",
+    "extra": "United States",
+    "likes": 0,
+    "comments": 0
   }
 ]
