@@ -872,43 +872,5 @@
     "extra": "France",
     "likes": 0,
     "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxLWU3c2U5UlN2Z29Oc2VaeUNIc2R1UWo2Qm5RVHU5Y2JydWt4cFVsRFdPWDFhNGVib1BqOWFtc2lBcFQwdXBQazZYQ3Ywdw?oc=5",
-    "title": "המועמד שמזנק בסקרים בצרפת ותוקף את ההכרה במדינה פלשתינית",
-    "description": "המועמד שמזנק בסקרים בצרפת ותוקף את ההכרה במדינה פלשתינית  C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxLWU3c2U5UlN2Z29Oc2VaeUNIc2R1UWo2Qm5RVHU5Y2JydWt4cFVsRFdPWDFhNGVib1BqOWFtc2lBcFQwdXBQazZYQ3Ywdw?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1797327626000,
-    "source": "C14",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxLWU3c2U5UlN2Z29Oc2VaeUNIc2R1UWo2Qm5RVHU5Y2JydWt4cFVsRFdPWDFhNGVib1BqOWFtc2lBcFQwdXBQazZYQ3Ywdw?oc=5",
-    "rssid": "laN254",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "France",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWmU3b0RYTXZ4eUdzd0tjVmMtZmRDeGE4UzFYaXlZNks3dVN0dXE0blZiMXVMRFFVTTkzR3pyd2FHcnU4MHhTUTNzcDdPMGtOTUNNWXh1ZU9QakRvMGNFc2ZRRGNXLV9SVzFFRm1aYmZLaDRuLTVqQVh6MlR0VUZvS2NhaTJyUlZOdTZ5cThOc1hEcFd3VEJfMVRDVEluU1c0bHNrUXJpR1F5VWVfWmNkQ0N1X2FRQjI0NTBYZFB5QzhvQWVnSlFTdHB4LWduMnd5VlQ2bFVWNmQwd19qTG13QTNCUldRbXp5T3R1TQ?oc=5",
-    "title": "«פלאים» ב-France 2: שנים-עשר מתמודדים על שישה מקומות בגמר ב-22 בדצמבר",
-    "description": "«פלאים» ב-France 2: שנים-עשר מתמודדים על שישה מקומות בגמר ב-22 בדצמבר  Sortir à Paris",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWmU3b0RYTXZ4eUdzd0tjVmMtZmRDeGE4UzFYaXlZNks3dVN0dXE0blZiMXVMRFFVTTkzR3pyd2FHcnU4MHhTUTNzcDdPMGtOTUNNWXh1ZU9QakRvMGNFc2ZRRGNXLV9SVzFFRm1aYmZLaDRuLTVqQVh6MlR0VUZvS2NhaTJyUlZOdTZ5cThOc1hEcFd3VEJfMVRDVEluU1c0bHNrUXJpR1F5VWVfWmNkQ0N1X2FRQjI0NTBYZFB5QzhvQWVnSlFTdHB4LWduMnd5VlQ2bFVWNmQwd19qTG13QTNCUldRbXp5T3R1TQ?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-    "timestamp": 1797321600000,
-    "source": "Sortir à Paris",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWmU3b0RYTXZ4eUdzd0tjVmMtZmRDeGE4UzFYaXlZNks3dVN0dXE0blZiMXVMRFFVTTkzR3pyd2FHcnU4MHhTUTNzcDdPMGtOTUNNWXh1ZU9QakRvMGNFc2ZRRGNXLV9SVzFFRm1aYmZLaDRuLTVqQVh6MlR0VUZvS2NhaTJyUlZOdTZ5cThOc1hEcFd3VEJfMVRDVEluU1c0bHNrUXJpR1F5VWVfWmNkQ0N1X2FRQjI0NTBYZFB5QzhvQWVnSlFTdHB4LWduMnd5VlQ2bFVWNmQwd19qTG13QTNCUldRbXp5T3R1TQ?oc=5",
-    "rssid": "laN254",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "France",
-    "likes": 0,
-    "comments": 0
   }
 ]
