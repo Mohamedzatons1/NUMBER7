@@ -815,43 +815,5 @@
     "extra": "Germany",
     "likes": 0,
     "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oTzF0RXJ1V0p1Z0xlMEF2TXN3eVNuZDdad1BhM2xvelRnbjVydTdmQVFlNGJoX19BZEt6WjJtNzJBdG9qeDl0OQ?oc=5",
-    "title": "גרמניה: יהודי חובש כיפה הותקף",
-    "description": "גרמניה: יהודי חובש כיפה הותקף  ערוץ 7",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oTzF0RXJ1V0p1Z0xlMEF2TXN3eVNuZDdad1BhM2xvelRnbjVydTdmQVFlNGJoX19BZEt6WjJtNzJBdG9qeDl0OQ?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1797406318000,
-    "source": "ערוץ 7",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oTzF0RXJ1V0p1Z0xlMEF2TXN3eVNuZDdad1BhM2xvelRnbjVydTdmQVFlNGJoX19BZEt6WjJtNzJBdG9qeDl0OQ?oc=5",
-    "rssid": "laN258",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "Germany",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pMlM1eEFzS2U1SjhPWVp1cTdCSU52dWh0aWVKalQ0R2hCT3V2cmtKVUhybmRDOFB2UHJvZW16ejR6c0NLWW1PNzN1LUFWeEtWd3dSUlNKNWpFcDlEUEVn?oc=5",
-    "title": "גרמניה: יהודי חובש כיפה הותקף על ידי גבר שעטה כאפייה פלסטינית",
-    "description": "גרמניה: יהודי חובש כיפה הותקף על ידי גבר שעטה כאפייה פלסטינית  YNET",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pMlM1eEFzS2U1SjhPWVp1cTdCSU52dWh0aWVKalQ0R2hCT3V2cmtKVUhybmRDOFB2UHJvZW16ejR6c0NLWW1PNzN1LUFWeEtWd3dSUlNKNWpFcDlEUEVn?oc=5",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "timestamp": 1797401919000,
-    "source": "YNET",
-    "publisher_id": "news.google.com",
-    "type": "article",
-    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pMlM1eEFzS2U1SjhPWVp1cTdCSU52dWh0aWVKalQ0R2hCT3V2cmtKVUhybmRDOFB2UHJvZW16ejR6c0NLWW1PNzN1LUFWeEtWd3dSUlNKNWpFcDlEUEVn?oc=5",
-    "rssid": "laN258",
-    "topic": "news",
-    "lang": "general",
-    "category": "العبرية",
-    "extra": "Germany",
-    "likes": 0,
-    "comments": 0
   }
 ]
